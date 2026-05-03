@@ -3,35 +3,6 @@
 A production-grade traffic sign detection and classification system using the ETHZ dataset.
 Combines YOLOv8 for object detection with XGBoost for classification via HOG + HSV features.
 
-## Project Structure
-
-```
-traffic_sign_recognition/
-├── configs/
-│   └── dataset.yaml          # YOLO dataset config
-├── data/
-│   ├── raw/                  # Original ETHZ dataset (images + annotations)
-│   ├── yolo_format/          # Converted YOLO annotations
-│   └── cropped/              # Cropped sign images for XGBoost
-├── src/
-│   ├── dataset.py            # Dataset loading and YOLO conversion
-│   ├── preprocessing.py      # Gaussian/median filtering
-│   ├── features.py           # HOG, HSV histogram, optional SIFT
-│   ├── train_yolo.py         # YOLOv8 training
-│   ├── train_xgboost.py      # XGBoost training
-│   ├── inference.py          # Hybrid pipeline inference
-│   ├── evaluation.py         # mAP, IoU, F1, confusion matrix
-│   └── visualization.py      # Drawing and plotting utilities
-├── weights/                  # Saved model weights
-├── results/                  # Evaluation outputs, plots
-└── README.md
-```
-
-## Setup
-
-```bash
-pip install ultralytics xgboost scikit-learn opencv-python numpy matplotlib seaborn joblib
-```
 
 ## ETHZ Dataset
 
